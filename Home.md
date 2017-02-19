@@ -37,12 +37,23 @@ Capstone Day
 # Requirements  
 ## Dependencies  
 **Hardware:** We use a [Leap](https://www.leapmotion.com/) device.  
-Python is the language of choice using packages included in requirement.txt.
+Python 2.7 with packages included in `requirement.txt`  
 
-# Development  
-Programming convention: We use Python 2.7. Single quotes (i.e. ') are used to represent strings.  
+# Development   
 
 ## Setup  
+Note: We suggest the use of Python virtual environments  
+
+**Leap Device Connection**  
+1. Connect Leap device via USB  
+2. Run `sudo /usr/sbin/leapd`  
+3. Run `LeapControlPanel` to see Diagnostic Viewer  
+
+## Coding Style
+* Single quotes around strings
+* Python 3-like printing and string formatting (e.g. `print('I am {} years old.'.format(22))`)
+* Make a conscious effort to follow all PEP8 conventions
 
 
-Will add API section later.
+
+TODO: API
