@@ -1,6 +1,4 @@
-Welcome to the LeapMotion-Sign-Language-Interpretor wiki!
-
-# Title: Sign Language Leap to English
+# Title: Sign Language _Leaps_ to English
 
 ##  Proposal
 
@@ -38,5 +36,13 @@ Capstone Day
 
 # Requirements  
 ## Dependencies  
-We use Leap device.  
+**Hardware:** We use a [Leap](https://www.leapmotion.com/) device.  
 Python is the language of choice using packages included in requirement.txt.
+
+# Development  
+Programming convention: We use Python 2.7. Single quotes (i.e. ') are used to represent strings.  
+
+## Setup  
+
+
+Will add API section later.
