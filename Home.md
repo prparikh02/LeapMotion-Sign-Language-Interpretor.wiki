@@ -36,4 +36,7 @@ Friday 3/31: Prototype and additional features 100% implemented and debugging co
 Friday 4/14: Poster and write up complete   
 Capstone Day  
 
-# Data Pipeline Process
+# Requirements  
+## Dependencies  
+We use Leap device.  
+Python is the language of choice using packages included in requirement.txt.
