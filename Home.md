@@ -35,3 +35,5 @@ Friday 3/3: Complete discussion of which additional features will be implemented
 Friday 3/31: Prototype and additional features 100% implemented and debugging completed   
 Friday 4/14: Poster and write up complete   
 Capstone Day  
+
+# Data Pipeline Process
