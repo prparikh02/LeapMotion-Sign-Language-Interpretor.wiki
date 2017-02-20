@@ -44,6 +44,11 @@ Python 2.7 with packages included in `requirement.txt`
 ## Setup  
 Note: We suggest the use of Python virtual environments  
 
+**V2 Tracking SDK**  
+1. Download the V2 Tracking SDK (not Orion!) from [here](https://developer.leapmotion.com/sdk/v2).  
+2. Install the .deb package corresponding to your machine architecture.  
+3. Get started with some code samples in the `LeapSDK/samples` directory.
+
 **Leap Device Connection**  
 1. Connect Leap device via USB  
 2. Run `sudo /usr/sbin/leapd`  
@@ -54,6 +59,8 @@ Note: We suggest the use of Python virtual environments
 * Python 3-like printing and string formatting (e.g. `print('I am {} years old.'.format(22))`)
 * Make a conscious effort to follow all PEP8 conventions
 
+## Data Acquisition Pipeline
+The `RawDataListener` object collects time series frames and takes on the job of writing to JSON output as `sample_{label}_{#}.json`.
 
-
-TODO: API
+## API
+TODO
