@@ -51,8 +51,8 @@ Note: We suggest the use of Python virtual environments
 
 **Leap Device Connection**  
 1. Connect Leap device via USB  
-2. Run `sudo /usr/sbin/leapd`  
-3. Run `LeapControlPanel` to see Diagnostic Viewer  
+2. Run `sudo /usr/sbin/leapd`  (Linux only)
+3. Run `LeapControlPanel` (or equivalent in your OS) to see Diagnostic Viewer 
 
 ## Coding Style
 * Single quotes around strings
